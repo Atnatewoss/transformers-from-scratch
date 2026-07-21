@@ -1,0 +1,140 @@
+text
+The transformer architecture processes input sequences in parallel using self attention mechanisms.
+Attention is all you need was the paper that introduced the transformer model to the world.
+Self attention allows the model to weigh the importance of different tokens in a sequence.
+Positional encoding provides information about the order of tokens in the input sequence.
+The feed forward network in a transformer processes each position independently.
+Layer normalization helps stabilize the hidden state distributions during training.
+The encoder in a transformer reads the input and produces a contextual representation.
+The decoder in a transformer generates output tokens one at a time using masked attention.
+Multi head attention allows the model to attend to information from different representation subspaces.
+The residual connection helps gradients flow through deep transformer networks during backpropagation.
+Training a language model requires large amounts of text data from diverse sources.
+Tokenization is the process of breaking text into smaller units called tokens.
+The vocabulary determines which tokens the model can recognize and generate.
+Embedding vectors map discrete tokens into continuous vector spaces for computation.
+Cosine similarity measures the angular distance between two embedding vectors in high dimensional space.
+Gradient descent is an optimization algorithm that iteratively updates model parameters to minimize loss.
+The learning rate controls how much model weights change during each training step.
+Backpropagation computes gradients by propagating errors backward through the network layers.
+The softmax function converts raw logits into probability distributions over the vocabulary.
+Cross entropy loss measures the difference between predicted and target probability distributions.
+Batch processing allows the model to process multiple sequences simultaneously for efficiency.
+Regularization techniques like dropout help prevent overfitting during model training.
+The transformer uses scaled dot product attention to compute attention weights efficiently.
+Key value and query matrices are learned projections used in the attention mechanism.
+The model learns to predict the next token given all previous tokens in the sequence.
+Pretraining on large corpora allows models to learn general language representations.
+Fine tuning adapts a pretrained model to specific downstream tasks and domains.
+Beam search is a decoding strategy that explores multiple candidate sequences during generation.
+Top k sampling selects from the k most probable next tokens to add diversity.
+Temperature scaling adjusts the sharpness of the probability distribution during sampling.
+The hidden dimension determines the size of internal representations in the transformer.
+The number of layers controls the depth and capacity of the transformer model.
+Residual connections enable training of very deep transformer networks without degradation.
+Multi head attention computes attention in parallel across different representation subspaces.
+The positional encoding adds sequence order information to the input embeddings.
+Sinusoidal positional encodings use sine and cosine functions of different frequencies.
+Learned positional embeddings are trained jointly with the rest of the model parameters.
+Masked language modeling trains the model to predict randomly masked tokens in the input.
+Causal language modeling trains the model to predict the next token given preceding context.
+The attention mask prevents the model from attending to padding tokens in the input.
+The causal mask prevents tokens from attending to future tokens during decoding.
+Scaling the dot product by the square root of the dimension prevents large attention values.
+The feed forward network applies two linear transformations with a nonlinearity in between.
+Gelu activation provides smooth nonlinearity that improves training stability in transformers.
+The model architecture determines how information flows through the network layers.
+Training data quality is crucial for building effective language models.
+Diverse text sources help the model learn robust language representations.
+Sentence level text provides meaningful context for learning language patterns.
+Paragraph level text captures longer range dependencies and discourse structure.
+Technical text exposes the model to specialized vocabulary and concepts.
+Conversational text teaches the model informal language patterns and dialogues.
+Narrative text helps the model learn storytelling structure and temporal reasoning.
+Scientific text provides exposure to formal reasoning and technical terminology.
+The tokenizer converts raw text into a sequence of token ids for the model.
+Bpe tokenization splits words into subword units based on frequency in the training corpus.
+Word piece tokenization is similar to bpe but uses a different merging criterion.
+Sentence piece tokenization operates directly on raw text without preprocessing.
+The vocabulary size determines the number of unique tokens the model can represent.
+A larger vocabulary captures more unique tokens but increases embedding parameter count.
+A smaller vocabulary uses more subword units but keeps the embedding matrix compact.
+The embedding matrix maps each token id to a dense vector representation.
+Token embeddings capture semantic meaning of individual words and subwords.
+Position embeddings capture the ordinal position of each token in the sequence.
+The sum of token and positional embeddings forms the input to the transformer layers.
+The self attention mechanism computes relationships between all pairs of tokens.
+Attention scores indicate how relevant each token is to every other token.
+The softmax function normalizes attention scores into a probability distribution.
+The context vector is a weighted sum of value vectors using attention weights.
+Multi head attention concatenates outputs from multiple attention heads and projects them.
+The output projection combines information from all attention heads into a single representation.
+The feed forward network processes each token representation independently and identically.
+The first linear layer expands the dimension by a factor typically around four.
+The second linear layer projects back to the model dimension.
+The residual connection adds the input of a sublayer to its output.
+Layer normalization is applied after the residual connection to stabilize training.
+The encoder stack consists of multiple identical layers with self attention and feed forward.
+The decoder stack adds cross attention to attend to the encoder output.
+Cross attention allows the decoder to access information from the input sequence.
+The final linear layer projects decoder outputs to vocabulary sized logits.
+The softmax layer converts logits to probabilities for next token prediction.
+The loss function measures how well the model predictions match the target tokens.
+Adam optimizer adapts learning rates for each parameter based on first and second moments.
+Learning rate scheduling adjusts the learning rate during training for better convergence.
+Warmup gradually increases the learning rate at the beginning of training.
+Decay gradually decreases the learning rate as training progresses.
+Gradient clipping prevents exploding gradients by limiting their maximum norm.
+Mixed precision training uses reduced numerical precision to speed up computation.
+The batch size determines how many sequences are processed before updating weights.
+The sequence length determines the maximum number of tokens the model can process.
+Padding ensures all sequences in a batch have the same length.
+Truncation limits sequences to the maximum allowed length for the model.
+The attention mechanism has quadratic complexity with respect to sequence length.
+Efficient attention variants reduce computational cost for very long sequences.
+Sparse attention restricts each token to attend to only a subset of other tokens.
+Linear attention approximates the full attention computation with lower complexity.
+The transformer has become the foundation for most modern natural language processing models.
+Large language models use transformer architectures with billions of parameters.
+Scaling laws describe how model performance improves with more data and parameters.
+Transfer learning allows models trained on one task to benefit other tasks.
+Multilingual models learn representations that transfer across different languages.
+The self supervised learning objective allows training on unlabeled text data.
+The model learns syntax semantics and pragmatics from the statistical patterns in text.
+Contextual embeddings capture different meanings of words based on their surrounding context.
+Word sense disambiguation improves when models use contextualized representations.
+Named entity recognition benefits from the contextual understanding provided by transformers.
+Machine translation was one of the first successful applications of the transformer.
+Text summarization generates concise summaries of longer documents using transformers.
+Question answering systems use transformers to find answers in given passages.
+Sentiment analysis classifies text as positive negative or neutral using transformers.
+Text generation produces coherent and contextually relevant sequences of text.
+Dialogue systems use transformers to generate appropriate responses in conversations.
+Code generation models use transformers trained on programming language corpora.
+The attention mechanism is the key innovation that makes transformers powerful.
+Understanding attention is essential for understanding how transformers work.
+The self attention computation involves three projections query key and value.
+The query asks what information is needed from other positions.
+The key specifies what information each position contains.
+The value provides the actual content to be aggregated.
+The dot product of query and key vectors produces attention scores.
+Scaling by the square root of the key dimension prevents the dot products from growing too large.
+The softmax function ensures attention weights sum to one across all positions.
+The weighted sum of value vectors produces the attention output for each position.
+Multi head attention runs multiple attention computations in parallel.
+Each head learns to focus on different types of relationships between tokens.
+One head might capture syntactic dependencies while another captures semantic similarity.
+The concatenation of head outputs provides a rich multi faceted representation.
+The linear projection after concatenation combines information from all heads.
+The transformer processes entire sequences in parallel rather than sequentially.
+This parallelism enables efficient training on modern hardware accelerators.
+The recurrent structure of RNNs limits their parallelization capability.
+Transformers replaced recurrent networks as the dominant architecture for sequence modeling.
+The key insight was that attention alone can capture dependencies without recurrence.
+The transformer achieves both parallelization and strong modeling of long range dependencies.
+The architecture consists of an encoder for understanding and a decoder for generation.
+Many models use only the encoder or only the decoder depending on the task.
+Encoder only models like bert are excellent for classification and understanding tasks.
+Decoder only models like gpt are excellent for text generation tasks.
+Encoder decoder models excel at sequence to sequence tasks like translation.
+The transformer architecture has proven remarkably versatile across many applications.
