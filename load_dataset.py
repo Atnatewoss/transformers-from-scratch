@@ -1,7 +1,11 @@
-from datasets import load_dataset
+from pathlib import Path
 
-dataset = load_dataset("wikitext", "wikitext-2-raw-v1")
+ROOT_DIR = Path(__file__).parent
+DATASET_PATH = ROOT_DIR / "tiny_corpus.csv"
 
-training_dataset = dataset["train"]
 
-print(training_dataset)
+def load_data():
+    
+    with open(DATASET_PATH, "r", encoding="utf-8") as f:
+        texts = f.read()
+        return texts
