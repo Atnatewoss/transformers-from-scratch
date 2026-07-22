@@ -24,10 +24,10 @@ def main():
 
     print(vectors)
 
-    # c_attention()
-    # d_feed_forward()
-    # e_layer_norm()
-    # f_lm_head()
+    # attention.forward()
+    # feed_forward.forward()
+    # layer_norm.forward()
+    # lm_head.forward()
 
 
 if __name__ == "__main__":
