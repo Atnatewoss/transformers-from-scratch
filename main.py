@@ -1,9 +1,9 @@
-from src.transformers_from_scratch.tokenizer import tokenize
-from src.transformers_from_scratch.embedding import embed
-from src.transformers_from_scratch import attention
-from src.transformers_from_scratch import feed_forward
-from src.transformers_from_scratch import layer_norm
-from src.transformers_from_scratch import lm_head
+from src.tokenizer import tokenize
+from src.embedding import embed
+from src import attention
+from src import feed_forward
+from src import layer_norm
+from src import lm_head
 
 from load_dataset import load_data
 
